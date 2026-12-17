@@ -1,0 +1,25 @@
+# MySQL khusus project ini (BUKAN dev-mysql milik stack dev lain di port 3306).
+# Hanya bisa diakses dari mesin sendiri: 127.0.0.1:3307. Password dibaca dari infra/mysql/.env
+# (gitignored; contoh isinya ada di .env.example). Data disimpan di volume docker route_mysql_data.
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: route-mysql
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: ${ROUTE_MYSQL_ROOT_PASSWORD:?isi dulu infra/mysql/.env}
+      MYSQL_DATABASE: route_optimizer
+      MYSQL_USER: route
+      MYSQL_PASSWORD: ${ROUTE_MYSQL_PASSWORD:?isi dulu infra/mysql/.env}
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - route_mysql_data:/var/lib/mysql
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+volumes:
+  route_mysql_data:

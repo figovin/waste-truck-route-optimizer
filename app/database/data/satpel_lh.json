@@ -1,0 +1,580 @@
+[
+  {
+    "kota": "Kota Adm. Jakarta Utara",
+    "kecamatan": "Penjaringan",
+    "name_found": "Satpel LH kec. Penjaringan",
+    "address": "Ktr. Kec., Jl. Pluit Raya No.5, RT.21/RW.8, Penjaringan, Jakarta Utara 14440",
+    "lat": -6.126086,
+    "lon": 106.794181,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Satpel LH kec. Penjaringan')",
+      "https://utara.jakarta.go.id/kelurahan/penjaringan/berita/1593-edukasi-terhadap-pelaku-pembakaran-sampah-serta-pemberian-sanksi-oleh-sudin-lh-jakarta-utara"
+    ],
+    "notes": "Google Maps pin explicitly named Satpel LH Penjaringan; its address says 'Ktr. Kec.' i.e. located at the Kantor Kecamatan Penjaringan (Jl. Pluit Raya No.5). Co-located with kantor kecamatan per that listing; not confirmed by an official page. Trucks may actually be parked elsewhere."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Utara",
+    "kecamatan": "Tanjung Priok",
+    "name_found": "Satuan Pelaksana Lingkungan Hidup Kecamatan Tanjung Priok",
+    "address": "Jl. Yos Sudarso, RT.16/RW.6, Kebon Bawang, Tanjung Priok, Jakarta Utara 14320 (plus code VVMR+6WG)",
+    "lat": -6.116927,
+    "lon": 106.89234,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Satuan Pelaksana Lingkungan Hidup Kecamatan Tanjung Priok')"
+    ],
+    "notes": "LH-specific Google Maps pin; address only street-level (no house number). No official page found."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Utara",
+    "kecamatan": "Koja",
+    "name_found": "Satpel LH Kecamatan Koja (@satpel.lh_koja)",
+    "address": "Jl. Mangga No.1, RT 10/RW 10, Kel. Lagoa, Koja, Jakarta Utara 14270",
+    "lat": -6.114514,
+    "lon": 106.911234,
+    "confidence": "medium",
+    "sources": [
+      "https://www.instagram.com/satpel.lh_koja/",
+      "https://sman110.sch.id/kunjungan-satpel-lh-koja-dan-walikota-jakarta-utara-tahun-2023.php?lang=en"
+    ],
+    "notes": "Address from the official Satpel LH Koja Instagram bio (seen via search snippet, not fetched directly). Geocoded with Google Maps to 'Gg. A4 Jl. Mangga No.1, RT.8/RW.10, Lagoa' (RT differs from the bio: 8 vs 10), so position is street/address-level, not a named LH pin."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Utara",
+    "kecamatan": "Cilincing",
+    "name_found": "Kantor Lingkungan Hidup Kecamatan Cilincing",
+    "address": "Jl. Sungai Landak, Cilincing, Jakarta Utara",
+    "lat": -6.102252,
+    "lon": 106.93938,
+    "confidence": "assumed",
+    "sources": [
+      "https://www.lampumerahnews.id/2026/05/kantor-lh-kecamatan-cilincing-dinilai.html",
+      "https://www.youtube.com/channel/UCPUECayea0zSN10QyEQQKYA/videos",
+      "stand-in: Kantor Camat Cilincing (OpenStreetMap)"
+    ],
+    "notes": "News (May 2026) confirms a dedicated Kantor LH Kecamatan Cilincing building in Kelurahan Cilincing (in poor condition, rebuild planned) but gives no street. Only a YouTube channel listing gives Jl. Sungai Landak No.7 (= kantor kecamatan address). Not credible enough -> null. Lead: Kantor Kecamatan Cilincing, Jl. Sungai Landak No.7. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Kantor Camat Cilincing (OpenStreetMap)."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Utara",
+    "kecamatan": "Pademangan",
+    "name_found": "Seksi Dinas Kebersihan Kecamatan Pademangan RW 14 (old naming)",
+    "address": "Jalan Industri Dalam, Pademangan, Jakarta Utara",
+    "lat": -6.144029,
+    "lon": 106.837423,
+    "confidence": "medium",
+    "sources": [
+      "https://www.openstreetmap.org/way/524635982 (HOT InAWARE field survey 2017)",
+      "https://www.instagram.com/satpellingkunganhidupademangan/"
+    ],
+    "notes": "Only source is an OSM building from the 2017 HOT InAWARE field survey using the pre-2016 'Dinas Kebersihan' name; the 'RW 14' suffix is odd (might be a sub-post). Nothing newer found (Google Maps has no Satpel LH Pademangan pin). Treat as weakest of the medium set; verify."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Utara",
+    "kecamatan": "Kelapa Gading",
+    "name_found": "Satpel LH Kecamatan Kelapa Gading",
+    "address": "Jl. Perintis Kemerdekaan, RW.5, Kelapa Gading Barat, Jakarta Utara",
+    "lat": -6.17179,
+    "lon": 106.890338,
+    "confidence": "assumed",
+    "sources": [
+      "https://faktual.net/satpel-lh-kelapa-gading-sosialisasikan-pengelolaan-sampah-lingkup-rukun-warga/",
+      "stand-in: Dinas Kebersihan (waste management) (Google Maps (research lead))"
+    ],
+    "notes": "Unit exists (news) but no address found. Lead: Google Maps place 'Dinas Kebersihan', Jl. Perintis Kemerdekaan, RW.5, Kelapa Gading Barat (-6.171790, 106.890338), category waste management, but not named for the kecamatan -> not used. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Dinas Kebersihan (waste management) (Google Maps (research lead))."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Tebet",
+    "name_found": "Kantor Satpel LH Tebet",
+    "address": "Jl. Tebet Barat Raya, RT.11/RW.7, Tebet Barat, Tebet, Jakarta Selatan 12810",
+    "lat": -6.232439,
+    "lon": 106.851213,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor Satpel LH Tebet' and 'Satpel LH Tebet')"
+    ],
+    "notes": "Two Google Maps listings ('Kantor Satpel LH Tebet' and 'Satpel LH Tebet', same street). ~170 m from 'TPS Dipo Sentral Tebet Barat'."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Setiabudi",
+    "name_found": "Satpel LH Kecamatan Setiabudi",
+    "address": "Jl. Setiabudi Barat No.8M, Setiabudi, Jakarta Selatan",
+    "lat": -6.208505,
+    "lon": 106.823633,
+    "confidence": "assumed",
+    "sources": [
+      "stand-in: Kantor Camat Setiabudi (OpenStreetMap)"
+    ],
+    "notes": "No LH-specific location found. Only lead: 'Saringan sampah LH Setia Budi Timur' (a canal trash screen, Guntur, -6.206014,106.829530) - not a depot. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Kantor Camat Setiabudi (OpenStreetMap)."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Mampang Prapatan",
+    "name_found": "Kantor SatPel Lingkungan Hidup Kec. Mampang Prapatan",
+    "address": "Jl. Kemang Timur I No.6, RT.6/RW.4, Bangka, Mampang Prapatan, Jakarta Selatan 12760",
+    "lat": -6.259301,
+    "lon": 106.825684,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor SatPel Lingkungan Hidup Kec.Mampang Prapatan')"
+    ],
+    "notes": "Named LH pin with full street address."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Pasar Minggu",
+    "name_found": "Dinas Lingkungan Hidup Satpel Pasar Minggu",
+    "address": "RT.12/RW.4, Pejaten Barat, Pasar Minggu, Jakarta Selatan 12510 (plus code PRJP+2XF)",
+    "lat": -6.269939,
+    "lon": 106.837437,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Dinas Lingkungan Hidup Satpel Pasar Minggu')"
+    ],
+    "notes": "Named LH pin but no street/house number. ~700 m from Sudin LH Jaksel (Kalibata)."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Kebayoran Lama",
+    "name_found": "SatPel Lingkungan Hidup Kec. Kebayoran Lama",
+    "address": "Jalan Delman Asri III area, RT.6/RW.11, Kebayoran Lama Utara, Jakarta Selatan 12240 (plus code QQ2C+XH9)",
+    "lat": -6.247588,
+    "lon": 106.771486,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'SatPel Lingkungan Hidup Kec. Kebayoran Lama')",
+      "https://www.openstreetmap.org/way/520229426 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google pin and independent OSM field-survey building ('Kantor Seksi Kebersihan Kecamatan Kebayoran Lama', Jl. Delman Asri III) agree within ~20 m."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Cilandak",
+    "name_found": "Dinas Lingkungan Hidup Kecamatan Cilandak",
+    "address": "Jl. Terusan Gaharu 1 No.2, RT.9/RW.11, Cilandak Barat, Jakarta Selatan 12430",
+    "lat": -6.279084,
+    "lon": 106.808053,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Dinas Lingkungan Hidup Kecamatan Cilandak')",
+      "https://www.openstreetmap.org/way/504689993 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google pin + OSM survey building 'Seksi Dinas Kebersihan' (Jl. Gaharu Terusan I) + another pin 'kantor dinas kebersihan' Jl. Terusan Gaharu 1 No.9, all within ~30 m. Note a separate 'DINAS LINGKUNGAN HIDUP (UPK CILANDAK)' at Jl. Kemang Sel. XII E is a different unit."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Kebayoran Baru",
+    "name_found": "Satpel LH Kebayoran Baru",
+    "address": "Jl. Kerinci VI No.18b, RT.13/RW.13, Gunung, Kebayoran Baru, Jakarta Selatan 12120",
+    "lat": -6.239084,
+    "lon": 106.789204,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Satpel LH Kebayoran Baru')",
+      "https://www.instagram.com/satpel.lh.kbb/"
+    ],
+    "notes": "Named LH pin with full address."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Pancoran",
+    "name_found": "Satpel Lingkungan Hidup Pancoran",
+    "address": "Jl. Rawajati Barat No.12, RT.12/RW.5, Rawajati, Pancoran, Jakarta Selatan 12750",
+    "lat": -6.251736,
+    "lon": 106.856533,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Satpel Lingkungan Hidup Pancoran')"
+    ],
+    "notes": "Named LH pin with full address, but Google category is mis-set ('Bar'), suggesting a low-quality user-added listing; no corroboration. Note Sudin LH Jaksel is also in Kec. Pancoran (Kalibata, -6.27305,106.83129)."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Jagakarsa",
+    "name_found": "Satpel LH Kecamatan Jagakarsa",
+    "address": "Jl. Sirsak No.2, Jagakarsa, Jakarta Selatan",
+    "lat": -6.334084,
+    "lon": 106.821613,
+    "confidence": "assumed",
+    "sources": [
+      "stand-in: Kantor Kecamatan Jagakarsa (OpenStreetMap)"
+    ],
+    "notes": "No LH Satpel pin found. Lead: DLH complex at Jl. Camat Gabun, Lenteng Agung (-6.3419,106.8403), but Google lists it as 'Asrama Dinas Lingkungan Hidup Lenteng Agung' / 'Komp Dinas Kebersihan' (staff housing), not a Satpel. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Kantor Kecamatan Jagakarsa (OpenStreetMap)."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Selatan",
+    "kecamatan": "Pesanggrahan",
+    "name_found": "Kantor Satpel LH Pesanggrahan",
+    "address": "Jl. Tol Jakarta-Serpong No.2, RT.9/RW.2, Pesanggrahan, Jakarta Selatan 12320",
+    "lat": -6.262696,
+    "lon": 106.756971,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor Satpel LH Pesanggrahan')"
+    ],
+    "notes": "Named LH pin with address; sits beside OSM street 'Jalan Kavling Dinas Kebersihan', which supports it."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Matraman",
+    "name_found": "Seksi Dinas Kebersihan Kecamatan Matraman (old naming)",
+    "address": "Jalan Galur Sari Timur, RT.12/RW.1, Utan Kayu Selatan, Matraman, Jakarta Timur 13120",
+    "lat": -6.198388,
+    "lon": 106.868755,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Seksi Dinas Kebersihan Kecamatan Matraman')",
+      "https://www.openstreetmap.org/way/482403680 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google and OSM agree within ~5 m, but both use the pre-DLH name; no current 'Satpel LH Matraman' listing found."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Pulogadung",
+    "name_found": "Kantor Satuan Pelaksana Lingkungan Hidup Kecamatan Pulogadung",
+    "address": "Jl. Gading Raya No.76, RT.1/RW.14, Pisangan Timur, Pulo Gadung, Jakarta Timur 13230",
+    "lat": -6.204053,
+    "lon": 106.882339,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'KANTOR SATUAN PELAKSANA LINGKUNGAN HIDUP' / 'Satpel Lingkungan Hidup Kecamatan Pulogadung')",
+      "https://jakarta.tribunnews.com/jakarta/435161/kantor-satpel-lingkungan-hidup-pulogadung-jaktim-terbakar-dini-hari-dipicu-panel-listrik",
+      "https://m.beritajakarta.id/read/152687/kebakaran-kantor-satpel-lh-pulo-gadung-diduga-dipicu-korsleting"
+    ],
+    "notes": "News (May 2026 fire) gives Jalan Gading Raya RT 01/14 Pisangan Timur; three Google pins agree within ~30 m. Office was damaged by fire 13 May 2026."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Jatinegara",
+    "name_found": "Dinas Lingkungan Hidup Kec. Jatinegara",
+    "address": "Jl. Mayjen D.I. Panjaitan No.16, RT.15/RW.2, Cipinang Besar Selatan, Jatinegara, Jakarta Timur 13410",
+    "lat": -6.234388,
+    "lon": 106.877698,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Dinas Lingkungan Hidup Kec.jatinegara')",
+      "https://www.waze.com/live-map/directions/id/jakarta/dinas-lingkungan-hidup-kec.jatinegara?to=place.ChIJPX40b23zaS4RwDq0Gonibos"
+    ],
+    "notes": "Named LH-kecamatan pin with address, but it is ~130 m from the national ministry building (KLHK / Pusat Standardisasi Instrumen LH, D.I. Panjaitan Kav.24); a mis-labelled ministry pin can't be fully ruled out. Verify."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Kramatjati",
+    "name_found": "Dipo PLN Satpel Lingkungan Hidup Kramat Jati",
+    "address": "RW.9, Cililitan, Kramat Jati, Jakarta Timur 13640 (plus code PVR9+3FM)",
+    "lat": -6.259792,
+    "lon": 106.868657,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Dipo PLN Satpel Lingkungan Hidup Kramat Jati')"
+    ],
+    "notes": "Named as a Satpel LH Kramat Jati 'dipo' (waste depot), ~350 m from the provincial DLH HQ complex (Jl. Mandala V). Might be the depot/pool rather than the office. No street address."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Pasar Rebo",
+    "name_found": "Dinas Kebersihan Kecamatan Pasar Rebo (old naming)",
+    "address": "Jl. Kalisari No.1, RT.9/RW.1, Pekayon, Pasar Rebo, Jakarta Timur 13710",
+    "lat": -6.339435,
+    "lon": 106.862467,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Dinas Kebersihan Kecamatan Pasar Rebo')",
+      "https://www.openstreetmap.org/way/153751671 (HOT InAWARE field survey 2017)",
+      "https://www.instagram.com/satpellhpasarrebo/"
+    ],
+    "notes": "Google and OSM survey agree within ~15 m; both use the old Dinas Kebersihan name. Satpel LH Pasar Rebo Instagram exists but its address was not seen."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Cakung",
+    "name_found": "Satpel LH Cakung",
+    "address": "RT.7/RW.5, Ujung Menteng, Cakung (plus code RX39+VJ8)",
+    "lat": -6.195337,
+    "lon": 106.969078,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Satpel LH Cakung')",
+      "https://www.instagram.com/dlh_cakung/"
+    ],
+    "notes": "Named LH pin, no street. Google's address string says 'Kota Bks, Jawa Barat 17132' (Bekasi) even though Ujung Menteng is a Jakarta kelurahan; the point lies right at the Jakarta/Bekasi border, at the far east edge of Cakung. Verify that it is inside DKI."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Duren Sawit",
+    "name_found": "Kantor Seksi Dinas Kebersihan Kecamatan Duren Sawit (old naming)",
+    "address": "Jalan Radin Inten, Klender/Duren Sawit, Jakarta Timur",
+    "lat": -6.21986,
+    "lon": 106.923196,
+    "confidence": "medium",
+    "sources": [
+      "https://www.openstreetmap.org/way/507298551 (HOT InAWARE field survey 2017)",
+      "https://www.openstreetmap.org/node/11922088941"
+    ],
+    "notes": "OSM survey building + OSM bus stop 'Dinas Kebersihan Duren Sawit' (also on Google) next to it. Old naming, no current Satpel LH pin found."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Makasar",
+    "name_found": "Satuan Pelaksana Lingkungan Hidup Kecamatan Makasar",
+    "address": "Jl. Pinang Ranti II, Makasar, Jakarta Timur",
+    "lat": -6.288516,
+    "lon": 106.883003,
+    "confidence": "assumed",
+    "sources": [
+      "https://timur.jakarta.go.id/ppid/storage/files/240902-113040.pdf",
+      "stand-in: Suku Dinas Lingkungan Hidup Jakarta Timur (Google Maps (research lead))"
+    ],
+    "notes": "Unit exists (2023 kecamatan annual report) but no location found. The Sudin LH Jaktim site lists 'Satuan Pelaksana: Pinang Ranti, Makasar' without detail; Sudin LH Jaktim pin is at Pinang Ranti (-6.288516,106.883003) - possibly co-located, unconfirmed. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Suku Dinas Lingkungan Hidup Jakarta Timur (Google Maps (research lead))."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Ciracas",
+    "name_found": "Kantor Satpel Lingkungan Hidup Ciracas",
+    "address": "Jl. Masjid, RT.10/RW.4, Cibubur, Ciracas, Jakarta Timur 13720 (plus code JVVH+PHG)",
+    "lat": -6.355685,
+    "lon": 106.878963,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor satpel Lingkungan Hidup ciracas')",
+      "https://www.openstreetmap.org/way/499237730 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google pin and OSM survey building ('Kantor Seksi Kebersihan Kecamatan Ciracas', Jalan Masjid) agree within ~5 m. Ignore OSM way 507118388 'Suku Dinas LH Kecamatan Ciracas' at -6.317,106.875 - that is the Komplek Kebersihan staff housing area."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Timur",
+    "kecamatan": "Cipayung",
+    "name_found": "Suku Dinas Lingkungan Hidup Kec. Cipayung",
+    "address": "Jl. Bina Marga No.2, RT.2/RW.4, Ceger, Cipayung, Jakarta Timur 13820",
+    "lat": -6.317118,
+    "lon": 106.892439,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Suku Dinas Lingkungan Hidup Kec. Cipayung')",
+      "https://www.waze.com/live-map/directions/id/daerah-khusus-ibukota-jakarta/suku-dinas-lingkungan-hidup-kec.-cipayung?to=place.ChIJqRjbnEDtaS4RqJOA_AkEl-0"
+    ],
+    "notes": "Named LH-kecamatan pin with full address (Google and Waze). Street name 'Bina Marga' is just the road name, not the Bina Marga agency."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Gambir",
+    "name_found": "Kantor Satlak Lingkungan Hidup Kec. Gambir",
+    "address": "Jl. Tanah Abang I No.1, RT.11/RW.8, Petojo Selatan, Gambir, Jakarta Pusat 10160",
+    "lat": -6.17128,
+    "lon": 106.819969,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor satlak lingkungan hidup kec gambir' + 'Kantor Seksi Dinas Kebersihan Kecamatan Gambir')",
+      "https://www.openstreetmap.org/way/496643319 (HOT InAWARE field survey 2017)",
+      "https://pusat.jakarta.go.id/news/2019/kasetpel-lh-gambir-percantik-kantor-pengolahan-sampah"
+    ],
+    "notes": "Two Google pins and OSM survey building agree within ~60 m. Same complex also hosts 'Kantor Lingkungan Hidup Daerah Kota Jakarta Pusat' (old city LH office)."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Sawah Besar",
+    "name_found": "Kantor Satpel LH Sawah Besar",
+    "address": "Jl. Krekot Jaya I No.4C, RT.1/RW.7, Pasar Baru, Sawah Besar, Jakarta Pusat 10710",
+    "lat": -6.161199,
+    "lon": 106.830144,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor satpel LH sawah besar')"
+    ],
+    "notes": "Named LH pin with full address."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Kemayoran",
+    "name_found": "Kantor Satuan Pelaksana Lingkungan Hidup Kec. Kemayoran",
+    "address": "Jl. Lapangan Pors XI No.9, RT.16/RW.4, Serdang, Kemayoran, Jakarta Pusat 10650",
+    "lat": -6.160843,
+    "lon": 106.864132,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor Satuan Pelaksana Lingkungan Hidup Kec. Kemayoran')",
+      "https://www.openstreetmap.org/way/497643967 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google (two pins, new and old names) and OSM survey agree within ~5 m."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Senen",
+    "name_found": "Kantor Satuan Pelaksana Lingkungan Hidup Kecamatan Senen",
+    "address": "Jl. Bungur Besar Raya No.20F, RT.20/RW.3, Bungur, Senen, Jakarta Pusat 10410",
+    "lat": -6.1689,
+    "lon": 106.843357,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor Satuan Pelaksana Lingkungan Hidup Kecamatan Senen')",
+      "https://www.openstreetmap.org/way/489254095 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google (two pins) + OSM survey + OSM 'Sudin Kebersihan Senen' nodes all within ~20 m. A 2019 news item said a new Satpel Senen office was being built - location assumed unchanged. Border: Nominatim reverse-geocodes the point to Gunung Sahari Selatan (Kec. Kemayoran); Google/OSM address says Bungur (Senen). It is on the Jl. Bungur Besar boundary."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Cempaka Putih",
+    "name_found": "Rumah Maggot BSF Satpel Cempaka Putih",
+    "address": "Jl. Rawa Kerbau No.5A / Jl. Rawasari Selatan, RT.16/RW.2, Cempaka Putih Timur, Jakarta Pusat 10510",
+    "lat": -6.184926,
+    "lon": 106.873735,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Rumah Maggot BSF Satpel Cempaka Putih (Pengelolaan Sampah Organik)')",
+      "https://m.beritajakarta.id/read/92638/satpel-lh-cempaka-putih-angkut-23173-kilogram-sampah-organik"
+    ],
+    "notes": "Pin is a Satpel Cempaka Putih facility (organic-waste maggot house), not explicitly the office, inside the Rawa Kerbau government complex ~80 m from Sudin LH Jakarta Pusat (Jl. Rawasari Timur No.1). Likely the Satpel base but co-located with the Sudin."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Menteng",
+    "name_found": "Satpel LH Kecamatan Menteng",
+    "address": "Jl. Irian, Gondangdia, Menteng, Jakarta Pusat",
+    "lat": -6.19242,
+    "lon": 106.825274,
+    "confidence": "assumed",
+    "sources": [
+      "https://twitter.com/satpelmenteng",
+      "stand-in: Dinas Lingkungan Hidup (Google Maps (research lead))"
+    ],
+    "notes": "No LH-Satpel pin found. Lead: Google place named only 'Dinas Lingkungan Hidup', Jl. Irian, Kepi, Menteng (-6.192420,106.825274) - generic name, not confirmed as the Satpel. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Dinas Lingkungan Hidup (Google Maps (research lead))."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Tanah Abang",
+    "name_found": "Dinas Kebersihan Kecamatan Tanah Abang (old naming)",
+    "address": "Jalan Kebon Kacang XI No.37, Kebon Kacang, Tanah Abang, Jakarta Pusat",
+    "lat": -6.189204,
+    "lon": 106.821214,
+    "confidence": "medium",
+    "sources": [
+      "https://www.openstreetmap.org/way/492945006 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Only one source: OSM building from 2017 HOT InAWARE field survey with full address, old 'Dinas Kebersihan' name. No current Google listing found. Verify."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Pusat",
+    "kecamatan": "Johar Baru",
+    "name_found": "SATPEL DLH JOHAR BARU",
+    "address": "Jl. Johar Baru Utara 1 No.27, RT.14/RW.3, Johar Baru, Jakarta Pusat 10560",
+    "lat": -6.181998,
+    "lon": 106.856381,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'SATPEL DLH JOHAR BARU')",
+      "https://www.openstreetmap.org/way/482192158 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google pin and OSM survey building 'Kantor Seksi Dinas Kebersihan' (Jl. Johar Baru Utara) agree within ~20 m."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Cengkareng",
+    "name_found": "Satuan Pelaksana Lingkungan Hidup Kec. Cengkareng",
+    "address": "Jl. Ambon No.2, RT.8/RW.2, Cengkareng Timur, Jakarta Barat 11730",
+    "lat": -6.149503,
+    "lon": 106.728545,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Satuan Pelaksana Lingkungan Hidup Kec. Cengkareng')",
+      "https://www.openstreetmap.org/way/334801951 (HOT InAWARE field survey 2017)"
+    ],
+    "notes": "Google pin and OSM survey 'Dinas Kebersihan Kecamatan Cengkareng' (Jalan Ambon) agree within ~5 m."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Grogol Petamburan",
+    "name_found": "Satpel LH Kecamatan Grogol Petamburan",
+    "address": "Jl. Perdana No.2, Wijaya Kusuma, Grogol Petamburan, Jakarta Barat",
+    "lat": -6.152545,
+    "lon": 106.772492,
+    "confidence": "assumed",
+    "sources": [
+      "stand-in: Suku Dinas Lingkungan Hidup Jakarta Barat (Google Maps (research lead))"
+    ],
+    "notes": "No location found. Note Sudin LH Jakarta Barat itself is in this kecamatan (Jl. Perdana No.2, Wijaya Kusuma, -6.152545,106.772492) - possibly co-located, unconfirmed. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Suku Dinas Lingkungan Hidup Jakarta Barat (Google Maps (research lead))."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Taman Sari",
+    "name_found": "Satpel LH Kecamatan Taman Sari",
+    "address": "Jl. Kemukus, Pinangsia, Taman Sari, Jakarta Barat",
+    "lat": -6.134237,
+    "lon": 106.815378,
+    "confidence": "assumed",
+    "sources": [
+      "stand-in: Kantor Kecamatan Tamansari (OpenStreetMap)"
+    ],
+    "notes": "No location found. Lead: Satpel LH staff activity reported at Kantor Kelurahan Taman Sari, Jl. Mangga Besar IV No.7 - not an office/depot. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Kantor Kecamatan Tamansari (OpenStreetMap)."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Tambora",
+    "name_found": "TPS3R Hanura - Kantor Satpel LH Tambora",
+    "address": "Jl. Hanura Raya (pertigaan) No.1, Tanah Sereal, Tambora, Jakarta Barat",
+    "lat": -6.157836,
+    "lon": 106.811135,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'TPS3R Hanura - Kantor Satpel LH Tambora')",
+      "https://barat.jakarta.go.id/berita/satpel-lh-tambora-angkut-tumpukan-sampah-bertahap-di-tanah-sereal"
+    ],
+    "notes": "Named Satpel LH Tambora office at the TPS3R Hanura. Lies on the Tambora/Taman Sari border - another Google pin at the same spot ('Dipo Sampah Hanura') is labelled Krukut, Taman Sari."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Kebon Jeruk",
+    "name_found": "Kantor Satpel Lingkungan Hidup Kecamatan Kebon Jeruk",
+    "address": "Jl. H. Tohir No.28, RT.2/RW.13, Kebon Jeruk, Jakarta Barat 11560",
+    "lat": -6.198927,
+    "lon": 106.771266,
+    "confidence": "high",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor Satpel Lingkungan Hidup Kecamatan Kebon Jeruk')",
+      "https://www.waze.com/id/live-map/directions/id/daerah-khusus-ibukota-jakarta/kantor-satpel-lingkungan-hidup-kecamatan-kebon-jeruk?to=place.ChIJD89j-9_2aS4Rj_EFOp0pZYc"
+    ],
+    "notes": "Several Google/Waze pins (new and old names) agree within ~30 m; phone 0821-1365-6138."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Kalideres",
+    "name_found": "Kantor Satpel Lingkungan Hidup Kalideres",
+    "address": "Jl. 5 No.12, RT.5/RW.12, Pegadungan (Komplek Dinas Kebersihan DKI), Kalideres, Jakarta Barat 11830",
+    "lat": -6.141675,
+    "lon": 106.717885,
+    "confidence": "high",
+    "sources": [
+      "https://www.waze.com/id/live-map/directions/id/daerah-khusus-ibukota-jakarta/kantor-satpel-lingkungan-hidup-kalideres?to=place.ChIJyW1QpOT5aS4RuXI7-eCKWaA",
+      "https://www.openstreetmap.org/way/516542322 (HOT InAWARE field survey 2017)",
+      "https://www.nasionalnews.id/ragam/bangunan-kantor-satpel-lh-kalideres-kumuh-dan-memprihatinkan/"
+    ],
+    "notes": "Waze/Google pin and OSM survey building agree within ~2 m; office is inside the DLH staff complex (Komplek Kebersihan) in Pegadungan. Border: Nominatim reverse-geocodes the point to Cengkareng Barat (Kec. Cengkareng); Google places it in Pegadungan (Kalideres). It is on the kecamatan boundary."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Pal Merah",
+    "name_found": "Kantor LH Satpel (Palmerah)",
+    "address": "Jl. ... 2 No.12, RT.2/RW.12, Palmerah, Jakarta Barat 11480 (plus code RQ2P+7PQ)",
+    "lat": -6.199224,
+    "lon": 106.786864,
+    "confidence": "medium",
+    "sources": [
+      "Google Maps place listing (queried via google.com/maps search, 'Kantor LH Satpel')"
+    ],
+    "notes": "Pin named only 'Kantor LH Satpel' (no kecamatan in name) located in Kel. Palmerah; street name truncated in the listing."
+  },
+  {
+    "kota": "Kota Adm. Jakarta Barat",
+    "kecamatan": "Kembangan",
+    "name_found": "Satpel LH Kecamatan Kembangan",
+    "address": "Taman Meruya Ilir, Kembangan, Jakarta Barat",
+    "lat": -6.195189,
+    "lon": 106.736466,
+    "confidence": "assumed",
+    "sources": [
+      "stand-in: Kantor Camat Kembangan (OpenStreetMap)"
+    ],
+    "notes": "No location found. Lead: Kantor Walikota Jakarta Barat (Jl. Kembangan Raya No.2) hosts LH-related offices, but nothing Satpel-specific. | ASSUMED 2026-11-07: no Satpel location found; stand-in = Kantor Camat Kembangan (OpenStreetMap)."
+  }
+]

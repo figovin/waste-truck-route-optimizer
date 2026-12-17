@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+build/
+dist/
+*.egg-info
+
+# Gurobi license (never commit)
+*.lic
+
+# Local secrets
+.env
+infra/mysql/.env
+
+# Large / regenerable data: OSM extract, OSRM graph, distance-matrix cache, logs
+data/raw/*.osm.pbf
+data/osrm/
+data/cache/
+data/*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
