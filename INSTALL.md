@@ -36,7 +36,7 @@ git clone https://github.com/figovin/waste-truck-route-optimizer.git
 cd waste-truck-route-optimizer
 ```
 
-Atau unduh ZIP dari halaman GitHub (tombol **Code → Download ZIP**) lalu ekstrak.
+Repositori ini memakai format SHA-256, jadi perlu Git 2.29 atau lebih baru (`git --version`). Cara lain: unduh ZIP dari halaman GitHub (tombol **Code → Download ZIP**) lalu ekstrak.
 
 ## 3. Pengaturan awal (sekali saja)
 
